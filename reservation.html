@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umaii Restaurant App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./images/logo1.png" alt="Umaii Restaurant Logo" />
+      </div>
+
+      <nav class="nav">
+        <a href="./Menu.html">Menu</a>
+        <a href="./Reservation.html">Reservations</a>
+        <a href="./Contact.html">Contact</a>
+
+        <!-- Cart -->
+        <div>
+          <a href="./cart.html" class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span></a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- RESERVATION FORM -->
+    <main class="reservation-page">
+      <h1>Reserve a Table</h1>
+      <p class="reservation-sub">
+        Book your table in advance and enjoy authentic Japanese cuisine
+      </p>
+
+      <form class="reservation-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Enter phone number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="date">Reservation Date</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div class="form-group">
+          <label for="time">Reservation Time</label>
+          <input type="time" id="time" required />
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <select id="guests" required>
+            <option value="">Select</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5+</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Special Requests (Optional)</label>
+          <textarea
+            id="notes"
+            rows="4"
+            placeholder="Any special requests?"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="reserve-btn">Confirm Reservation</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-brand">© 2026 Umaii</p>
+
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

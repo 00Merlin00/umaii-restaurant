@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umaii Restaurant App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="./js/cart.js"></script>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <img src="./images/logo1.png" alt="Umaii Restaurant Logo" />
+      </div>
+
+      <nav class="nav">
+        <a href="./Home.html">Home</a>
+        <a href="./Menu.html">Menu</a>
+        <a href="./Reservation.html">Reservations</a>
+        <a href="./Contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- CART PAGE -->
+    <main class="cart-page">
+      <h1>Your Cart</h1>
+
+      <div class="cart-container">
+        <!-- LEFT: CART CONTENT -->
+        <section class="cart-items">
+          <div class="empty-cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p>Your cart is empty</p>
+            <a href="./Menu.html" class="back-to-menu">Go to Menu</a>
+          </div>
+        </section>
+
+        <!-- RIGHT: ORDER SUMMARY -->
+        <aside class="cart-summary">
+          <h2>Order Summary</h2>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>₹0</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Tax (10%)</span>
+            <span>₹0</span>
+          </div>
+
+          <hr />
+
+          <div class="summary-row total">
+            <strong>Total</strong>
+            <strong>₹0</strong>
+          </div>
+
+          <button class="checkout-btn" disabled>Proceed to Checkout</button>
+        </aside>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-brand">© 2026 Umaii</p>
+
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="./script/cart.js"></script>
+  </body>
+</html>

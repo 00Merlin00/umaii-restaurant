@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umaii Restaurant App</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <img src="./images/logo1.png" alt="Umaii Restaurant Logo" />
+      </div>
+
+      <nav class="nav">
+        <a href="./Home.html">Home</a>
+        <a href="./Reservation.html">Reservations</a>
+        <a href="./Contact.html">Contact</a>
+
+        <!-- Cart -->
+        <a href="./cart.html" class="cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cart-count">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- MENU HEADER -->
+    <section class="menu-header">
+      <h2>Our Signature Japanese Dishes</h2>
+      <p>Freshly prepared, authentic flavors straight from Japan</p>
+    </section>
+
+    <!-- MENU ITEMS -->
+    <section class="items">
+      <!-- 1 -->
+      <article class="item-card">
+        <img
+          src="https://www.craftycookbook.com/wp-content/uploads/2024/04/nigiri-sushi-1200.jpg"
+          alt="Nigiri Sushi"
+        />
+        <h3>Nigiri Sushi</h3>
+        <p>Hand-pressed rice topped with fresh fish.</p>
+        <p><strong>₹250</strong></p>
+        <div
+          class="cart-control"
+          data-id="1"
+          data-name="Nigiri Sushi"
+          data-price="250"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="item-card">
+        <img
+          src="https://www.justonecookbook.com/wp-content/uploads/2020/01/Sushi-Rolls-Maki-Sushi-%E2%80%93-Hosomaki-1106-II.jpg"
+          alt="Maki"
+        />
+        <h3>Maki</h3>
+        <p>Rice and fillings rolled in seaweed.</p>
+        <p><strong>₹200</strong></p>
+
+        <div class="cart-control" data-id="2" data-name="Maki" data-price="200">
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="item-card">
+        <img
+          src="https://images.squarespace-cdn.com/content/v1/55be995de4b071c106b3b4c0/d2bc7a89-3663-41d5-a76a-470c9169c4f8/Sashimi%2BPlatter-01.jpg"
+          alt="Sashimi"
+        />
+        <h3>Sashimi</h3>
+        <p>Fresh raw fish slices without rice.</p>
+        <p><strong>₹300</strong></p>
+        <div
+          class="cart-control"
+          data-id="3"
+          data-name="Sashimi"
+          data-price="300"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="item-card">
+        <img
+          src="https://m.media-amazon.com/images/I/71Tw7GCZ%2BSL._AC_UF894%2C1000_QL80_.jpg"
+          alt="Chirashi"
+        />
+        <h3>Chirashi</h3>
+        <p>Sushi rice bowl topped with assorted fish.</p>
+        <p><strong>₹350</strong></p>
+        <div
+          class="cart-control"
+          data-id="4"
+          data-name="Chirashi"
+          data-price="350"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="item-card">
+        <img
+          src="https://thechutneylife.com/wp-content/uploads/2023/06/SweetandSpicyUdonNoodles-SingleBowl-Macro.jpg"
+          alt="Udon"
+        />
+        <h3>Udon</h3>
+        <p>Thick wheat noodles in mild broth.</p>
+        <p><strong>₹180</strong></p>
+        <div class="cart-control" data-id="5" data-name="Udon" data-price="180">
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="item-card">
+        <img
+          src="https://cookingwithawallflower.com/wp-content/uploads/2021/05/Soba-Noodle-Vegetable-Stir-Fry-1.jpg"
+          alt="Soba"
+        />
+        <h3>Soba</h3>
+        <p>Thin buckwheat noodles.</p>
+        <p><strong>₹190</strong></p>
+        <div class="cart-control" data-id="6" data-name="Soba" data-price="190">
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="item-card">
+        <img
+          src="https://theplantbasedwok.com/wp-content/uploads/2019/08/closeup-scaled.jpg"
+          alt="Yakisoba"
+        />
+        <h3>Yakisoba</h3>
+        <p>Stir-fried noodles with vegetables.</p>
+        <p><strong>₹220</strong></p>
+        <div
+          class="cart-control"
+          data-id="7"
+          data-name="Yakisoba"
+          data-price="220"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="item-card">
+        <img
+          src="https://thewoksoflife.com/wp-content/uploads/2023/07/gyudon-7.jpg"
+          alt="Donburi"
+        />
+        <h3>Donburi</h3>
+        <p>Rice bowl with savory toppings.</p>
+        <p><strong>₹260</strong></p>
+        <div
+          class="cart-control"
+          data-id="8"
+          data-name="Donburi"
+          data-price="260"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="item-card">
+        <img
+          src="https://www.onceuponachef.com/images/2024/01/chicken-teriyaki.jpg"
+          alt="Katsu Curry"
+        />
+        <h3>Katsu Curry</h3>
+        <p>Fried cutlet with Japanese curry.</p>
+        <p><strong>₹280</strong></p>
+        <div
+          class="cart-control"
+          data-id="9"
+          data-name="Katsu Curry"
+          data-price="280"
+        >
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-brand">© 2026 Umaii</p>
+      </div>
+    </footer>
+
+    <!-- CART SCRIPT -->
+    <script src="./script/cart.js"></script>
+  </body>
+</html>
